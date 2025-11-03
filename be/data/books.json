@@ -1,0 +1,88 @@
+[
+  {
+    "id": 1,
+    "title": "Tôi Thấy Hoa Vàng Trên Cỏ Xanh",
+    "author": "Nguyễn Nhật Ánh",
+    "categoryId": 1,
+    "category": "Tiểu thuyết",
+    "description": "Một tác phẩm kinh điển của văn học Việt Nam, kể về tuổi thơ dữ dội và những kỷ niệm không thể nào quên của hai anh em Thiều và Tường.",
+    "coverImage": "/uploads/7.jpg",
+    "rating": 4.8,
+    "readCount": 15420,
+    "publishYear": 2010,
+    "pages": 368,
+    "content": "Nội dung đầy đủ của cuốn sách..."
+  },
+  {
+    "id": 2,
+    "title": "Dune: Hành Tinh Cát",
+    "author": "Frank Herbert",
+    "categoryId": 2,
+    "category": "Khoa học viễn tưởng",
+    "description": "Một trong những tác phẩm khoa học viễn tưởng vĩ đại nhất mọi thời đại, kể về cuộc chiến giành quyền kiểm soát hành tinh sa mạc Arrakis.",
+    "coverImage": "/uploads/8.jpg",
+    "rating": 4.9,
+    "readCount": 8750,
+    "publishYear": 1965,
+    "pages": 688,
+    "content": "Nội dung đầy đủ của cuốn sách..."
+  },
+  {
+    "id": 3,
+    "title": "Me Before You",
+    "author": "Jojo Moyes",
+    "categoryId": 3,
+    "category": "Lãng mạn",
+    "description": "Câu chuyện tình yêu cảm động giữa Louisa Clark và Will Traynor, một cuốn sách khiến hàng triệu người rơi nước mắt.",
+    "coverImage": "/uploads/9.jpg",
+    "rating": 4.7,
+    "readCount": 12300,
+    "publishYear": 2012,
+    "pages": 369,
+    "content": "Nội dung đầy đủ của cuốn sách..."
+  },
+  {
+    "id": 4,
+    "title": "Sherlock Holmes: Cuộc Phiêu Lưu",
+    "author": "Arthur Conan Doyle",
+    "categoryId": 4,
+    "category": "Trinh thám",
+    "description": "Tuyển tập những vụ án kinh điển của thám tử vĩ đại Sherlock Holmes và người bạn đồng hành Watson.",
+    "coverImage": "/uploads/10.jpg",
+    "rating": 4.8,
+    "readCount": 9870,
+    "publishYear": 1892,
+    "pages": 307,
+    "content": "Nội dung đầy đủ của cuốn sách..."
+  },
+  {
+    "id": 5,
+    "title": "Khởi Nghiệp Tinh Gọn",
+    "author": "Eric Ries",
+    "categoryId": 5,
+    "category": "Kinh doanh",
+    "description": "Phương pháp khởi nghiệp hiệu quả với chi phí tối thiểu, được áp dụng bởi hàng nghìn startup thành công.",
+    "coverImage": "/uploads/11.jpg",
+    "rating": 4.6,
+    "readCount": 6540,
+    "publishYear": 2011,
+    "pages": 336,
+    "content": "Nội dung đầy đủ của cuốn sách..."
+  },
+  {
+    "id": 6,
+    "title": "Steve Jobs",
+    "author": "Walter Isaacson",
+    "categoryId": 6,
+    "category": "Tự truyện",
+    "description": "Cuốn tự truyện chính thức về cuộc đời và sự nghiệp của Steve Jobs, người đồng sáng lập Apple.",
+    "coverImage": "/uploads/12.jpg",
+    "rating": 4.9,
+    "readCount": 11200,
+    "publishYear": 2011,
+    "pages": 656,
+    "content": "Nội dung đầy đủ của cuốn sách..."
+  }
+]
+
+

@@ -1,0 +1,34 @@
+[
+  {
+    "email": "admin@example.com",
+    "name": "Admin",
+    "role": "admin",
+    "password": "admin123"
+  },
+  {
+    "email": "alice@example.com",
+    "name": "Alice",
+    "role": "user",
+    "password": "user12345"
+  },
+  {
+    "email": "bob@example.com",
+    "name": "Bob",
+    "role": "user",
+    "password": "user12345"
+  },
+  {
+    "email": "charlie@example.com",
+    "name": "Charlie",
+    "role": "user",
+    "password": "user12345"
+  },
+  {
+    "email": "diana@example.com",
+    "name": "Diana",
+    "role": "user",
+    "password": "user12345"
+  }
+]
+
+

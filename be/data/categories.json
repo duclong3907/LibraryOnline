@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "name": "Tiểu thuyết",
+    "description": "Các tác phẩm tiểu thuyết kinh điển và hiện đại",
+    "bookCount": 245,
+    "image": "/uploads/1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Khoa học viễn tưởng",
+    "description": "Thế giới tương lai và công nghệ",
+    "bookCount": 156,
+    "image": "/uploads/2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Lãng mạn",
+    "description": "Những câu chuyện tình yêu đẹp",
+    "bookCount": 189,
+    "image": "/uploads/3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Trinh thám",
+    "description": "Những bí ẩn cần được giải mã",
+    "bookCount": 134,
+    "image": "/uploads/4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Kinh doanh",
+    "description": "Sách về quản lý và khởi nghiệp",
+    "bookCount": 98,
+    "image": "/uploads/5.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Tự truyện",
+    "description": "Câu chuyện cuộc đời của những người nổi tiếng",
+    "bookCount": 76,
+    "image": "/uploads/6.jpg"
+  }
+]
+
+
