@@ -26,26 +26,6 @@ npm run dev
 - Ảnh upload phục vụ tại đường dẫn `/uploads/<filename>`
 - Frontend đã cấu hình proxy `/api` trỏ về cổng 5000
 
-## Chạy MongoDB bằng Docker (khuyên dùng)
-- Yêu cầu: cài Docker Desktop
-- Tại thư mục `be`:
-```
-npm run mongo:up
-# hoặc (Windows)
-scripts\mongo-up.bat
-# hoặc (Git Bash/mac/Linux)
-scripts/mongo-up.sh
-```
-- Tắt và xóa volume:
-```
-npm run mongo:down
-# hoặc
-scripts\mongo-down.bat
-scripts/mongo-down.sh
-```
-- Mongo chạy tại: `mongodb://127.0.0.1:27017`
-- Mongo Express UI: `http://localhost:8081`
-
 ## Upload ảnh
 - Endpoint: `POST /api/upload`
 - Form field: `image`
